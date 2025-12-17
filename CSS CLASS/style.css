@@ -1,0 +1,22 @@
+ body {
+                background-color: rgb(242, 245, 245); /* page background */
+                 font-size: medium;
+                 font-family: 'Segoe UI'; /* font style */
+                 color :black; /* font color */ 
+            }
+            h1 { background-color: rgb(255, 6, 6);
+                text-align: center; 
+                margin-top: 60px;
+                margin-left: 50px;
+            }
+
+            p{
+                text-align: left; 
+                margin-top: 20px;
+                margin-left: 50px;
+            }
+            .age{
+                color: blue;
+                font-weight: bold;
+            }
+            
